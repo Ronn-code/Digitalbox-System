@@ -104,7 +104,7 @@ function Home(){
                 <button className="bg-orange-400 px-6 py-2 rounded-lg text-white">Monthly</button>
                 <button className="bg-orange-50 px-8 py-2 rounded-lg">Yearly</button>
             </div>
-            <section className="md:flex  gap-8 ml-16 md:ml-6 lg:ml-64">
+            <section className="md:flex  gap-8 ml-32 md:ml-6 lg:ml-64">
                 <div className=" w-64 rounded-xl bg-white shadow-sm hover:shadow-2xl px-4 py-6  my-12">
                     <div className="flex">
                         <h2 className="font-bold text-xl">$0</h2>
