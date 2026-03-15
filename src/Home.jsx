@@ -173,6 +173,12 @@ function Home(){
                         </nav>
                     </div>
                 </div>
+                <footer class="text-center py-4 text-sm text-gray-500">
+                    © 2026 | Designed & Developed by 
+                    <a href="https://yourportfolio.com" target="_blank" class="text-orange-500 hover:underline">
+                    Ronn
+                    </a>
+                </footer>
             </section>
         </div>
     )
